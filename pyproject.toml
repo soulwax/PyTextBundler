@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=42", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pytextbundler"
+version = "0.1.0"
+description = "Recursively bundle text from files into code.txt with separators."
+authors = [
+  { name="Your Name", email="you@example.com" }
+]
+readme = "README.md"
+license = { file="LICENSE" }
+requires-python = ">=3.7"
+dependencies = []
+
+[project.scripts]
+pytextbundler = "pytextbundler.cli:main"
